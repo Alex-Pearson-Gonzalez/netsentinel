@@ -5,7 +5,7 @@ disable-model-invocation: true
 argument-hint: "[concept]"
 ---
 
-Teach me **$ARGUMENTS** as it applies to NetSentinel. I know Python, SQL and basic networking; I'm new to most ML and LLM topics.
+Teach me **$ARGUMENTS** as it applies to NetSentinel. I know basic Python (Java OOP well), SQL and basic networking; I'm new to most ML and LLM topics.
 
 1. **Intuition first.** What problem it solves and the mental model, in 3–5 bullets.
 2. **One worked example from this project.** Use a recorded response in `tests/fixtures/`, a table from our schema, or a realistic BGP case. Keep any code under 20 lines and runnable.
